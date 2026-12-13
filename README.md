@@ -163,6 +163,12 @@ Before running the complete pick-and-place sequence:
 
 **Important:** Do not power the DC motors directly from the Arduino. Use suitable motor drivers and an appropriately rated external power supply with a common ground.
 
+## Project Demonstration
+
+Watch the complete working demonstration of the robotic arm:
+
+[**▶ Watch Project Demonstration**]([PASTE_YOUR_GOOGLE_DRIVE_LINK_HERE](https://drive.google.com/file/d/1VGa0h7XPRWXq-my4BsL4bct2bstBYTjT/view?usp=drive_link))
+
 ## Future Improvements
 
 - Encoder-based closed-loop motor positioning.
