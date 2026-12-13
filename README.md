@@ -165,7 +165,7 @@ Before running the complete pick-and-place sequence:
 
 Watch the complete working demonstration of the robotic arm:
 
-[**▶ Watch Project Demonstration**] - (https://drive.google.com/file/d/1VGa0h7XPRWXq-my4BsL4bct2bstBYTjT/view?usp=drive_link)
+[**▶ Watch Project Demonstration**] (https://drive.google.com/file/d/1VGa0h7XPRWXq-my4BsL4bct2bstBYTjT/view?usp=drive_link)
 
 ## Future Improvements
 
