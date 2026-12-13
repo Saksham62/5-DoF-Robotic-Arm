@@ -90,15 +90,13 @@ The main program uses time-based motor control to estimate joint positions.
 
 The movement duration is calculated using:
 
-\[
-T = \frac{\Delta\theta}{360}\times T_{360}
-\]
+T = [(delta (theta))/360] * T_(360)
 
 Where:
 
-- \(T\) = Required motor movement time
-- \(\Delta\theta\) = Required angular displacement
-- \(T_{360}\) = Time taken by the motor to complete one full rotation
+- T = Required motor movement time
+- delta(theta) = Required angular displacement
+- T_(360) = Time taken by the motor to complete one full rotation
 
 The program uses calibrated motor rotation times and predefined PWM values to control movement.
 
@@ -167,7 +165,7 @@ Before running the complete pick-and-place sequence:
 
 Watch the complete working demonstration of the robotic arm:
 
-[**▶ Watch Project Demonstration**]([PASTE_YOUR_GOOGLE_DRIVE_LINK_HERE](https://drive.google.com/file/d/1VGa0h7XPRWXq-my4BsL4bct2bstBYTjT/view?usp=drive_link))
+[**▶ Watch Project Demonstration**]((https://drive.google.com/file/d/1VGa0h7XPRWXq-my4BsL4bct2bstBYTjT/view?usp=drive_link))
 
 ## Future Improvements
 
